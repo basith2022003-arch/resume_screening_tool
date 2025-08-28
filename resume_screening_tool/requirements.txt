@@ -1,0 +1,11 @@
+
+flask
+nltk
+scikit-learn
+sentence-transformers
+numpy
+pandas
+pyresparser
+spacy
+pdfminer.six
+python-docx
